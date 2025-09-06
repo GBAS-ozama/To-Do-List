@@ -19,6 +19,7 @@ html {
     --cor-principal: #F54927;
     --cor-secundaria: #fff;
     --cor-texto: #000;
+    --cor-input: #cbcbcb;
     --cor-adicionar: #079C1B;
     --cor-deletar: #9C2007;
 }
@@ -28,7 +29,51 @@ html {
     height: 100vh;
     width: 100%;
     display: flex;
+    align-items: center;
     justify-content: center;
-    flex-direction: column;
     background-color: var(--cor-principal);
+}
+
+    /* div que contém o conteúdo  */
+.content {
+    width: 400px;
+    padding: 1rem;
+    border-radius: 10px;
+    background-color: var(--cor-secundaria);
+}
+
+    /* titulo */
+.content span {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--cor-texto);
+}
+
+    /* div para digitar e adicionar as tarefas */
+.taskInput {
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+    margin-top: 15px;
+}
+
+    /* input */
+.taskInput input{
+    width: 100%;
+    padding-inline: 0.5rem;
+}
+
+    /* botão de adiconar as tarefas */
+.taskInput button {
+    padding: 5px;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    color: var(--cor-secundaria);
+    background-color: var(--cor-adicionar);
+}
+
+    /* <!-- div que agrupa as tarefas --> */
+.tasks {
+    margin-top: 15px;
 }
